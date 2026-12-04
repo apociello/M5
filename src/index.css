@@ -1,0 +1,38 @@
+@import 'tailwindcss';
+
+/* Dark mode by class on <html>, toggled with a button */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Polar: cool neutrals, from snow (50) to polar night (950) */
+  --color-polar-50: oklch(0.98 0.005 240);
+  --color-polar-100: oklch(0.95 0.01 240);
+  --color-polar-200: oklch(0.9 0.015 240);
+  --color-polar-300: oklch(0.82 0.02 240);
+  --color-polar-400: oklch(0.7 0.03 245);
+  --color-polar-500: oklch(0.58 0.035 250);
+  --color-polar-600: oklch(0.48 0.04 255);
+  --color-polar-700: oklch(0.39 0.045 258);
+  --color-polar-800: oklch(0.29 0.045 260);
+  --color-polar-900: oklch(0.21 0.04 262);
+  --color-polar-950: oklch(0.15 0.035 265);
+
+  /* Glacier: the accent, an icy cyan-blue */
+  --color-glacier-50: oklch(0.97 0.02 215);
+  --color-glacier-100: oklch(0.93 0.04 215);
+  --color-glacier-200: oklch(0.87 0.07 215);
+  --color-glacier-300: oklch(0.8 0.1 215);
+  --color-glacier-400: oklch(0.72 0.13 218);
+  --color-glacier-500: oklch(0.63 0.14 222);
+  --color-glacier-600: oklch(0.54 0.13 228);
+  --color-glacier-700: oklch(0.46 0.12 232);
+  --color-glacier-800: oklch(0.38 0.1 235);
+  --color-glacier-900: oklch(0.31 0.08 238);
+  --color-glacier-950: oklch(0.22 0.06 240);
+
+  /* Typography */
+  --font-display: 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
+
+  /* Radius */
+  --radius-card: 1.5rem;
+}
