@@ -9,7 +9,7 @@ const NAV_LINKS = [
 
 function Navbar() {
   return (
-    <header className="sticky top-0 z-10 border-b border-polar-200 bg-polar-50/80 backdrop-blur dark:border-polar-800 dark:bg-polar-950/80">
+    <header className="sticky top-0 z-10 border-b border-polar-200 bg-polar-50 dark:border-polar-800 dark:bg-polar-950">
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
         <a
           href="#top"
