@@ -1,4 +1,3 @@
-import { MapPin } from 'lucide-react';
 import { cn } from '../utils/cn.js';
 
 // How many grid cells each card takes (complete class names for Tailwind)
@@ -42,10 +41,6 @@ function AnimalCard({ animal }) {
           </p>
         </div>
         <p className="text-polar-700 dark:text-polar-200">{animal.fact}</p>
-        <p className="flex items-center gap-2 text-sm text-polar-600 dark:text-polar-300">
-          <MapPin className="size-4 shrink-0" aria-hidden="true" />
-          {animal.habitat}
-        </p>
       </div>
     </article>
   );
