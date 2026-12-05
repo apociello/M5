@@ -9,7 +9,7 @@ function Hero() {
           and the text stays dark in both themes (lg:dark:) to be readable on the snow */}
       <div className="relative lg:absolute lg:inset-0 lg:-z-10">
         <img
-          src="/images/arctic-fox.jpg"
+          src="/images/hero.jpg"
           alt="Arctic fox sitting in the snow, looking at the camera"
           className="aspect-4/3 w-full object-cover object-left lg:aspect-auto lg:size-full lg:object-left-bottom"
         />
