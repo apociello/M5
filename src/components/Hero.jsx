@@ -16,7 +16,7 @@ function Hero() {
       </div>
 
       <div className="mx-auto flex w-full max-w-6xl px-4 py-12 sm:px-6 lg:py-24">
-        <div className="flex flex-col gap-6 lg:ml-auto lg:w-5/12">
+        <div className="flex flex-col gap-6 motion-safe:animate-fade-up lg:ml-auto lg:w-5/12">
           <p className="text-sm font-semibold tracking-widest text-glacier-700 uppercase dark:text-glacier-200 lg:dark:text-glacier-700">
             A field guide to the far north
           </p>
