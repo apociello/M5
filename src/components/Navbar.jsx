@@ -3,8 +3,6 @@ import ThemeToggle from './ThemeToggle.jsx';
 const NAV_LINKS = [
   { href: '#on-the-ice', label: 'On the ice' },
   { href: '#under-the-ice', label: 'Under the ice' },
-  { href: '#adaptations', label: 'Adaptations' },
-  { href: '#threats', label: 'Threats' },
 ];
 
 function Navbar() {

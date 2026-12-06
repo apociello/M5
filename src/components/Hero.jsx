@@ -36,11 +36,11 @@ function Hero() {
               <ArrowDown className="size-4" aria-hidden="true" />
             </ButtonLink>
             <ButtonLink
-              href="#threats"
+              href="#under-the-ice"
               variant="outline"
               className="lg:dark:border-polar-900/30 lg:dark:text-polar-900 lg:dark:hover:bg-polar-900/5"
             >
-              Why they are at risk
+              Dive under the ice
             </ButtonLink>
           </div>
         </div>
