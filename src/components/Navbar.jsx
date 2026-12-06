@@ -17,7 +17,7 @@ function Navbar() {
         </a>
 
         <div className="flex items-center gap-6">
-          <ul className="hidden gap-6 md:flex">
+          <ul className="hidden gap-6 sm:flex">
             {NAV_LINKS.map((link) => (
               <li key={link.href}>
                 <a
