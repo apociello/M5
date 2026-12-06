@@ -5,7 +5,7 @@ export const LAND_ANIMALS = [
     latinName: 'Ursus maritimus',
     fact: 'Its fur is not white: each hair is transparent and hollow, and the skin underneath is black to soak up the sun.',
     image: '/images/polar-bear.jpg',
-    alt: 'Polar bear standing on its hind legs, raising a paw',
+    alt: 'Polar bear mother and cub walking on the sea ice',
   },
   {
     id: 'arctic-fox',
