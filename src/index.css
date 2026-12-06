@@ -34,7 +34,7 @@
   --font-display: 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
 
   /* Radius */
-  --radius-card: 1.5rem;
+  --radius-card: 6px;
 
   /* Entrance animation → animate-fade-up */
   --animate-fade-up: fade-up 0.8s ease-out both;

@@ -13,7 +13,11 @@ function UnderTheIce() {
       className="scroll-mt-16 bg-glacier-100 dark:bg-polar-900"
     >
       <div className="mx-auto flex max-w-6xl flex-col gap-8 px-4 py-12 sm:px-6 lg:gap-12 lg:py-16">
-        <SectionHeader eyebrow="Under the ice" title="Life in the frozen sea">
+        <SectionHeader
+          number="02"
+          eyebrow="Under the ice"
+          title="Life in the frozen sea"
+        >
           Below the floating ice lies a cold, dark ocean. The deeper you go, the
           stranger it gets.
         </SectionHeader>

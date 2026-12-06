@@ -1,24 +1,28 @@
 import { cn } from '../utils/cn.js';
 
-// How many grid cells each card takes (complete class names for Tailwind)
-const SIZES = {
-  featured: 'sm:col-span-2 lg:row-span-2',
-  wide: 'sm:col-span-2',
-  normal: '',
+// featured: big photo on top, caption below. From lg the photo grows (flex-1) to match
+// the height of the list beside it · compact: small square photo beside the text
+const LAYOUTS = {
+  featured: {
+    card: 'flex-col gap-4',
+    photo: 'aspect-4/3 w-full lg:aspect-auto lg:flex-1',
+    name: 'text-3xl',
+  },
+  compact: {
+    card: 'items-center gap-5',
+    photo: 'size-28 shrink-0 sm:size-32 lg:size-36',
+    name: 'text-xl',
+  },
 };
 
-function AnimalCard({ animal }) {
-  const isFeatured = animal.size === 'featured';
+function AnimalCard({ animal, layout = 'compact' }) {
+  const styles = LAYOUTS[layout];
 
   return (
-    <article
-      className={cn(
-        'flex flex-col overflow-hidden rounded-card border border-polar-200 bg-white shadow-sm dark:border-polar-800 dark:bg-polar-900 dark:shadow-none',
-        SIZES[animal.size],
-      )}
-    >
-      {/* flex-1: the photo grows to fill the card, so big cards get a big photo */}
-      <div className="relative min-h-56 flex-1">
+    <article className={cn('flex', styles.card)}>
+      <div
+        className={cn('relative overflow-hidden rounded-card', styles.photo)}
+      >
         <img
           src={animal.image}
           alt={animal.alt}
@@ -26,12 +30,12 @@ function AnimalCard({ animal }) {
         />
       </div>
 
-      <div className="flex flex-col gap-3 p-6">
+      <div className="flex flex-col gap-2">
         <div>
           <h3
             className={cn(
-              'font-display text-xl font-extrabold text-polar-900 dark:text-polar-50',
-              isFeatured && 'lg:text-3xl',
+              'font-display font-extrabold text-polar-900 dark:text-polar-50',
+              styles.name,
             )}
           >
             {animal.name}
