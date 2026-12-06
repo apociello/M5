@@ -37,3 +37,43 @@ export const LAND_ANIMALS = [
     size: 'wide',
   },
 ];
+
+// Sorted from shallowest to deepest diver: the layout steps down in the same order
+export const MARINE_ANIMALS = [
+  {
+    id: 'walrus',
+    name: 'Walrus',
+    latinName: 'Odobenus rosmarus',
+    fact: 'It uses its tusks like ice picks to haul its body, over a tonne, out of the water.',
+    depth: '80 m',
+    image: '/images/walrus.jpg',
+    alt: 'Walrus with long tusks resting on the ice',
+  },
+  {
+    id: 'harp-seal',
+    name: 'Harp seal',
+    latinName: 'Pagophilus groenlandicus',
+    fact: 'Its pups are born with a white coat that blends with the ice, and swap it for grey fur after about three weeks.',
+    depth: '370 m',
+    image: '/images/harp-seal.webp',
+    alt: 'White harp seal pup lying on the ice',
+  },
+  {
+    id: 'narwhal',
+    name: 'Narwhal',
+    latinName: 'Monodon monoceros',
+    fact: 'Its "horn" is really a tooth: a spiral tusk that can grow up to 3 metres long.',
+    depth: '1,500 m',
+    image: '/images/narwhal.jpeg',
+    alt: 'Narwhal swimming underwater with its long spiral tusk',
+  },
+  {
+    id: 'greenland-shark',
+    name: 'Greenland shark',
+    latinName: 'Somniosus microcephalus',
+    fact: 'It can live around 400 years, longer than any other known vertebrate, and swims slower than you walk.',
+    depth: '2,200 m',
+    image: '/images/greenland-shark.webp',
+    alt: 'Greenland shark swimming in dark water under the ice',
+  },
+];
